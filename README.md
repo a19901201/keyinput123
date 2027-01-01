@@ -9,7 +9,7 @@
 
 ## 下載與安裝
 
-1. 下載 [Smart-Priority-Bopomofo-Setup-0.8.4.exe](https://github.com/sakiwatashi/keyinput123/releases/download/v0.8.4/Smart-Priority-Bopomofo-Setup-0.8.4.exe)
+1. 下載 [Smart-Priority-Bopomofo-Setup-0.8.5.exe](https://github.com/a19901201/keyinput123/releases/download/v0.8.5/Smart-Priority-Bopomofo-Setup-0.8.5.exe)
    （或到 [Releases](https://github.com/sakiwatashi/keyinput123/releases/latest) 頁面，
    `SHA256SUMS.txt` 可用來核對檔案）。
 2. 執行安裝程式，允許系統管理員權限。Windows 若跳出 SmartScreen 警告，按

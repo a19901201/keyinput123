@@ -148,5 +148,5 @@ jobs:
         with:
           body_path: release-notes.md
           files: |
-            release/Smart-Priority-Bopomofo-Setup-0.8.4.exe
+            release/Smart-Priority-Bopomofo-Setup-0.8.5.exe
             release/SHA256SUMS.txt
